@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anatoly"
+version = "0.1.0"
+description = "Sistema de tickets personal, instalable por proyecto: tickets locales, cola con monitor y sesiones resolutoras, operado en lenguaje natural desde Claude Code."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "IronDevz" }]
+keywords = ["tickets", "issue-tracker", "cli", "claude", "claude-code", "git"]
+dependencies = []
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Software Development :: Bug Tracking",
+]
+
+[project.urls]
+Homepage = "https://github.com/juanlumanmx29/anatoly"
+Repository = "https://github.com/juanlumanmx29/anatoly"
+
+[project.scripts]
+anatoly = "anatoly.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["anatoly*"]
+
+[tool.setuptools.package-data]
+anatoly = ["templates/**/*", "templates/**/.gitkeep"]

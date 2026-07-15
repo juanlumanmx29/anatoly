@@ -1,0 +1,11 @@
+# Módulos de Anatoly (documento vivo). Edítalo a mano o con `anatoly module add`.
+#
+# Un módulo es una ETIQUETA LÓGICA de ruteo + una sesión resolutora, NO una
+# reestructuración física del código. `path` (opcional) apunta a dónde vive ese
+# código HOY; si el repo es plano, déjalo vacío o apunta a la raíz/un glob.
+#
+#   [modules.backend]
+#   prefix = "BACK"
+#   responsibility = "API, dominio, persistencia, validaciones."
+#   kind = "backend"
+#   path = "backend/"
